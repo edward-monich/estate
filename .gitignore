@@ -1,6 +1,18 @@
+# misc
 .venv/
-__pycache__/
-*.sqlite3
 .env
-.DS_Store
 media/
+
+# ide
+.idea/
+__pycache__/
+.vscode/
+
+# python
+*.pyc
+
+# mac
+.DS_Store
+
+# django
+*.sqlite3

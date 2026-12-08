@@ -1,5 +1,5 @@
 """
-WSGI estate for estate project.
+WSGI config for estate project.
 
 It exposes the WSGI callable as a module-level variable named ``application``.
 

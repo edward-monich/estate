@@ -1,5 +1,5 @@
 """
-ASGI estate for estate project.
+ASGI config for estate project.
 
 It exposes the ASGI callable as a module-level variable named ``application``.
 
